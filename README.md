@@ -7,7 +7,7 @@
   ![issues](https://img.shields.io/github/issues/Chtholly344/AL-Build?label=Issues)
   
   <p align="center">
-    使用 Github Workflow 一键构建对应区服的 APK/XAPK 安装包
+    基于AL-Build构建，release为vivo渠道服
     <br />
     <br />
     <a>发现问题？提交</a>
