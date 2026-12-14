@@ -1,6 +1,6 @@
 <div align="center">
   <img src="https://count.getloli.com/@azurlanejmbq?name=azurlanejmbq&theme=moebooru&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt="访问计数" />
-  <h3 align="center">AL Build</h3>
+  <h3 align="center">AL Build-vivo渠道服</h3>
 
   ![forks](https://img.shields.io/github/forks/Chtholly344/AL-Build.svg?style=flat&label=Forks)
   ![stars](https://img.shields.io/github/stars/Chtholly344/AL-Build?style=flat&label=Stars)
